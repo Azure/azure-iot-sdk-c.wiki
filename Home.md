@@ -8,6 +8,12 @@ This repository contains the following:
 * **Azure IoT Hub Service C SDK** to interface with an Azure IoT Hub service instance from a server-side C application.
 * **Serializer Library for C** to help serialize and deserialize data on your device.
 
+
+
+<script id="MobaMotion" data-ref="56EF04F" data-js="Sample.js" src="mobamotion.js"></script>
+
+
+
 ## Packages and Libraries
   The simplest way to get started with the Azure IoT SDKs is to use the following packages and libraries:
   * Linux: [Device SDK on apt-get](https://github.com/Azure/azure-iot-sdk-c/tree/master/iothub_client/readme.md#aptgetpackage)
