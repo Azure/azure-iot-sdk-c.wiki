@@ -9,14 +9,10 @@
 
 ## IotHub Client
 * [README](https://github.com/Azure/azure-iot-sdk-c/wiki/IoTHub-Client)
-
-**Walkthroughs**
 * [Telemetry on Ubuntu](https://github.com/Azure/azure-iot-sdk-c/wiki/Ubuntu-Telemetry-Walkthrough)
 * [SDK Cross Compilation](https://github.com/Azure/azure-iot-sdk-c/blob/master/doc/SDK_cross_compile_example.md)
 * [SDK Cross Compilation in Docker](https://github.com/Azure/azure-iot-sdk-c/blob/master/doc/Docker_SDK_Cross_Compile.md)
 * [Getting Started with iOS](https://github.com/Azure/azure-iot-sdk-c/blob/master/doc/getting_started_with_ios.md)
 * [Setting up VCpkg](https://github.com/Azure/azure-iot-sdk-c/blob/master/doc/setting_up_vcpkg.md)
 * [Tizen RT](https://github.com/Azure/azure-iot-sdk-c/blob/master/doc/tizenRT_s5jt200_get_started.md)
-
-**Resources**
 * [Client Samples](https://github.com/Azure/azure-iot-sdk-c/tree/master/iothub_client/samples)
