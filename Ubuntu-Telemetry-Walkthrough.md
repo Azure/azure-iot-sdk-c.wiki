@@ -4,7 +4,7 @@ This sample shows how to create a program that uses the Azure IoT SDK C package 
 
 ## Setting up IoT Hub Environment
 
-1. If you have not already, follow the instructions [here](link!) to set up your IoT Hub enviornment on Azure.
+1. If you have not already, follow the instructions [here](https://github.com/Azure/azure-iot-device-ecosystem/blob/master/setup_iothub.md) to set up your IoT Hub enviornment on Azure.
 
 2. Create a IoT Hub device and copy it's device connection string to be used later. Instructions on this can also be found in the link in step 1.
    
