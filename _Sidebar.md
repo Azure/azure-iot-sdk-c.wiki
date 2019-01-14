@@ -4,7 +4,7 @@
 * [C SDK on CocoaPods](https://github.com/Azure/azure-iot-sdk-c/blob/master/doc/sdk_cocoapods.md)
 * [IoTHub C SDK Options](https://github.com/Azure/azure-iot-sdk-c/blob/master/doc/Iothub_sdk_options.md)
 * [C SDK Metrics](https://github.com/Azure/azure-iot-sdk-c/blob/master/doc/c_sdk_resource_information.md)
-* [Connection and Messaging Reliability](https://github.com/Azure/azure-iot-sdk-c/blob/master
+* [Connection and Messaging Reliability](https://github.com/Azure/azure-iot-sdk-c/blob/master/doc/connection_and_messaging_reliability.md)
 * [Devbox Setup](https://github.com/Azure/azure-iot-sdk-c/blob/master/doc/devbox_setup.md)
 ### [IotHub Client](https://github.com/Azure/azure-iot-sdk-c/wiki/IoTHub-Client)
 **Walkthroughs**
@@ -16,4 +16,3 @@
 * [Tizen RT](https://github.com/Azure/azure-iot-sdk-c/blob/master/doc/tizenRT_s5jt200_get_started.md)
 **Resources**
 * [Client Samples](https://github.com/Azure/azure-iot-sdk-c/tree/master/iothub_client/samples)
-/doc/connection_and_messaging_reliability.md)
