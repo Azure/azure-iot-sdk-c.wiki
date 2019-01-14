@@ -1,5 +1,3 @@
-# C SDK Wiki
-
 ## General Resources
 
 * [Run End to End Tests](https://github.com/Azure/azure-iot-sdk-c/blob/master/doc/run_end_to_end_tests.md)
