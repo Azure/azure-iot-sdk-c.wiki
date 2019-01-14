@@ -56,17 +56,6 @@ To find Azure IoT SDKs in other languages, please refer to the [azure-iot-sdks](
 
 To learn more about building Azure IoT Applications, you can visit the [Azure IoT Dev Center](https://azure.microsoft.com/en-us/develop/iot/).
 
-# Long Term Support
-
-The Azure IoT C SDK offers a Long Term Support (LTS) version is shielded from unwanted changes, while still incorporating critical bugfixes related to security and performance. A new LTS version will be created every 6 months. The lifetime of an LTS branch is currently planned for one year, subject to change by the Azure IoT SDK team. 
-
-
-| Package | Github Branch | LTS Status | LTS Start Date | Maintenance End Date | Removed Date |
-| :-----------: | :-----------: | :--------: | :------------: | :------------------: | :----------: |
-| Nuget: 1.1.33<br/> Xenial: 0.1.0.0-35xenial<br/> Trusty: 0.1.0-37trusty<br/>     | lts_01_2018   | Active     | 2018-01-01     | 2018-06-30           | 2018-12-31   |
-| 1.x.x         | lts_07_2017   | Deprecated | 2017-07-01     | 2017-12-31           | 2018-06-30   |
-
-
 ---
 This project has adopted the [Microsoft Open Source Code of Conduct](https://opensource.microsoft.com/codeofconduct/). For more information see the [Code of Conduct FAQ](https://opensource.microsoft.com/codeofconduct/faq/) or contact [opencode@microsoft.com](mailto:opencode@microsoft.com) with any additional questions or comments.
 
