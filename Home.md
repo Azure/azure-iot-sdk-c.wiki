@@ -18,7 +18,7 @@ The Azure IoT C SDK and accompanying libraries enable developers to more easily 
 
 * **Azure IoT Hub Device C SDK:** Connect devices running C code to Azure IoT Hub.
 * **Azure IoT Hub Service C SDK:** Interface with an Azure IoT Hub service instance from a server-side C application.
-* **Azure IoT Hub Provisioning Client SDK:** TODO provisioning_client folder vs provisioning_service_client folder???
+* **Azure IoT Hub Provisioning Client SDK:** Client SDK for automated device provisioning.
 * **Azure IoT Hub Device Provisioning Service Client SDK:** Enroll devices with [Azure IoT Device Provisioning Services](https://docs.microsoft.com/azure/iot-dps/) and managing enrollments lists.
 * **Serializer Library for C:** A tool to help serialize and deserialize data on your device.
 
