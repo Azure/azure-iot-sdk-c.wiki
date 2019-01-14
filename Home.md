@@ -1,38 +1,30 @@
 # Azure IoT C SDKs and Libraries
 
-[![Build Status](https://azure-iot-sdks.visualstudio.com/azure-iot-sdks/_apis/build/status/c/integrate-into-repo-C)](https://azure-iot-sdks.visualstudio.com/azure-iot-sdks/_build/latest?definitionId=85)
-
 This repository contains the following:
 * **Azure IoT Hub Device C SDK** to connect devices running C code to Azure IoT Hub.
 * **Azure IoT Hub Device Provisioning Service Client SDK** for enrolling devices with [Azure IoT Device Provisioning Services](https://docs.microsoft.com/azure/iot-dps/) and managing enrollments lists.
 * **Azure IoT Hub Service C SDK** to interface with an Azure IoT Hub service instance from a server-side C application.
 * **Serializer Library for C** to help serialize and deserialize data on your device.
 
-
-
-<script id="MobaMotion" data-ref="56EF04F" data-js="Sample.js" src="mobamotion.js"></script>
-
-
-
 ## Packages and Libraries
   The simplest way to get started with the Azure IoT SDKs is to use the following packages and libraries:
-  * Linux: [Device SDK on apt-get](https://github.com/Azure/azure-iot-sdk-c/tree/master/iothub_client/readme.md#aptgetpackage)
-  * mbed:                                      [Device SDK library on MBED](https://github.com/Azure/azure-iot-sdk-c/tree/master/iothub_client/readme.md#mbed)
-  * Arduino:                                   [Device SDK library in the Arduino IDE](https://github.com/Azure/azure-iot-sdk-c/tree/master/iothub_client/readme.md#arduino)
-  * Windows:                                   [Device SDK on NuGet](https://github.com/Azure/azure-iot-sdk-c/tree/master/iothub_client/readme.md#nugetpackage)
+  * Linux: [Device SDK on apt-get](./iothub_client/readme.md#aptgetpackage)
+  * mbed:                                      [Device SDK library on MBED](./iothub_client/readme.md#mbed)
+  * Arduino:                                   [Device SDK library in the Arduino IDE](./iothub_client/readme.md#arduino)
+  * Windows:                                   [Device SDK on NuGet](./iothub_client/readme.md#nugetpackage)
   * iOS:                                       [Device SDK on CocoaPod](https://cocoapods.org/pods/AzureIoTHubClient)
 
 ## Samples
   Here are a set of simple samples that will help you get started:
-  * [Device SDK Samples](https://github.com/Azure/azure-iot-sdk-c/tree/master/iothub_client/samples/)
-  * [Service SDK Samples](https://github.com/Azure/azure-iot-sdk-c/tree/master/iothub_service_client/samples/)
-  * [Serializer Library Samples](https://github.com/Azure/azure-iot-sdk-c/tree/master/serializer/samples/)
+  * [Device SDK Samples](./iothub_client/samples/)
+  * [Service SDK Samples](./iothub_service_client/samples/)
+  * [Serializer Library Samples](./serializer/samples/)
 
 ## Compile the SDK
 
 When no package or library is available for your platform or if you want to modify the SDK code, or port the SDK to a new platform, then you can leverage the build environment provided in the repository.
-  * [Device SDK](https://github.com/Azure/azure-iot-sdk-c/tree/master/iothub_client/readme.md#compile)
-  * [Service SDK](https://github.com/Azure/azure-iot-sdk-c/tree/master/iothub_service_client/readme.md#compile)
+  * [Device SDK](./iothub_client/readme.md#compile)
+  * [Service SDK](./iothub_service_client/readme.md#compile)
 
 ## SDK API Reference Documentation
 
@@ -65,7 +57,7 @@ To learn more about building Azure IoT Applications, you can visit the [Azure Io
 | Connection Pooling - Specifying number of connections                                                            | :heavy_minus_sign:  | :heavy_minus_sign:  | :heavy_multiplication_x: | :heavy_multiplication_x: | :heavy_multiplication_x: |                                                                                                                                                                                                                                                                                                                   |
 
 
-This SDK also contains options you can set and platform specific features.  You can find detail list in this [document](https://github.com/Azure/azure-iot-sdk-c/tree/master/doc/Iothub_sdk_options.md).
+This SDK also contains options you can set and platform specific features.  You can find detail list in this [document](./doc/Iothub_sdk_options.md).
 
 
 ### Service Client SDK
@@ -82,7 +74,7 @@ This SDK also contains options you can set and platform specific features.  You 
 | [File Upload](https://docs.microsoft.com/azure/iot-hub/iot-hub-devguide-file-upload)                    | :heavy_multiplication_x:                | Set up your backend app to send file upload notification receiver.                                                                 |
 
 ### Provisioning client SDK
-This repository contains [provisioning client SDK](https://github.com/Azure/azure-iot-sdk-c/tree/master/provisioning_client) for the [Device Provisioning Service](https://docs.microsoft.com/azure/iot-dps/).  
+This repository contains [provisioning client SDK](./provisioning_client) for the [Device Provisioning Service](https://docs.microsoft.com/azure/iot-dps/).  
 
 :heavy_check_mark: feature available  :heavy_multiplication_x: feature planned but not supported  :heavy_minus_sign: no support planned
 
@@ -94,15 +86,15 @@ This repository contains [provisioning client SDK](https://github.com/Azure/azur
 | X.509 Enrollment Group      | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | This SDK supports connecting your device to the Device Provisioning Service via [enrollment group](https://docs.microsoft.com/azure/iot-dps/concepts-service#enrollment) using [X.509 root certificate](https://docs.microsoft.com/azure/iot-dps/concepts-security#root-certificate).                                                                                                                                                                                         |
 
 ### Provisioniong Service SDK
-This repository contains [provisioning service client SDK](https://github.com/Azure/azure-iot-sdk-c/tree/master/provisioning/service/) for the Device Provisioning Service to [programmatically enroll devices](https://docs.microsoft.com/en-us/azure/iot-dps/how-to-manage-enrollments-sdks).
+This repository contains [provisioning service client SDK](./provisioning/service/) for the Device Provisioning Service to [programmatically enroll devices](https://docs.microsoft.com/en-us/azure/iot-dps/how-to-manage-enrollments-sdks).
 
 | Feature                                            | Support            | Description                                                                                                                                                                                                                                            |
 |----------------------------------------------------|--------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| CRUD Operation with TPM Individual Enrollment      | :heavy_check_mark: | Programmatically manage device enrollment using TPM with the service SDK.  Please visit the [samples folder](https://github.com/Azure/azure-iot-sdk-c/tree/master/provisioning_service_client/) to learn more about this feature. |
-| Bulk CRUD Operation with TPM Individual Enrollment | :heavy_check_mark: | Programmatically bulk manage device enrollment using TPM with the service SDK.  Please visit the [samples folder](https://github.com/Azure/azure-iot-sdk-c/tree/master/provisioning_service_client/) to learn more about this feature. |
-| CRUD Operation with X.509 Individual Enrollment    | :heavy_check_mark: | Programmatically manage device enrollment using X.509 individual enrollment with the service SDK.  Please visit the [samples folder](https://github.com/Azure/azure-iot-sdk-c/tree/master/provisioning/service/samples/) to learn more about this feature. |
-| CRUD Operation with X.509 Group Enrollment         | :heavy_check_mark: | Programmatically manage device enrollment using X.509 group enrollment with the service SDK.  Please visit the [samples folder](https://github.com/Azure/azure-iot-sdk-c/tree/master/provisioning_service_client/) to learn more about this feature. |
-| Query enrollments                                  | :heavy_check_mark: | Programmatically query registration states with the service SDK.  Please visit the [samples folder](https://github.com/Azure/azure-iot-sdk-c/tree/master/provisioning_service_client/) to learn more about this feature.                                                                            |
+| CRUD Operation with TPM Individual Enrollment      | :heavy_check_mark: | Programmatically manage device enrollment using TPM with the service SDK.  Please visit the [samples folder](./provisioning_service_client/) to learn more about this feature. |
+| Bulk CRUD Operation with TPM Individual Enrollment | :heavy_check_mark: | Programmatically bulk manage device enrollment using TPM with the service SDK.  Please visit the [samples folder](./provisioning_service_client/) to learn more about this feature. |
+| CRUD Operation with X.509 Individual Enrollment    | :heavy_check_mark: | Programmatically manage device enrollment using X.509 individual enrollment with the service SDK.  Please visit the [samples folder](./provisioning/service/samples/) to learn more about this feature. |
+| CRUD Operation with X.509 Group Enrollment         | :heavy_check_mark: | Programmatically manage device enrollment using X.509 group enrollment with the service SDK.  Please visit the [samples folder](./provisioning_service_client/) to learn more about this feature. |
+| Query enrollments                                  | :heavy_check_mark: | Programmatically query registration states with the service SDK.  Please visit the [samples folder](./provisioning_service_client/) to learn more about this feature.                                                                            |
 
 ## OS Platforms and Hardware Compatibility
 
@@ -235,7 +227,7 @@ Below is a table showing the mapping of the LTS branches to the packages release
 * <sup>1</sup> All scheduled dates are subject to change by the Azure IoT SDK team.
 
 ### Planned Release Schedule
-![](https://github.com/Azure/azure-iot-sdk-c/blob/master/lts_branches.png)
+![](./lts_branches.png)
 
 ---
 This project has adopted the [Microsoft Open Source Code of Conduct](https://opensource.microsoft.com/codeofconduct/). For more information see the [Code of Conduct FAQ](https://opensource.microsoft.com/codeofconduct/faq/) or contact [opencode@microsoft.com](mailto:opencode@microsoft.com) with any additional questions or comments.
