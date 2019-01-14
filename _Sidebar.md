@@ -1,6 +1,6 @@
 # C SDK Wiki
 
-**Resources**
+## General Resources
 
 * [Run End to End Tests](https://github.com/Azure/azure-iot-sdk-c/blob/master/doc/run_end_to_end_tests.md)
 * [C SDK on CocoaPods](https://github.com/Azure/azure-iot-sdk-c/blob/master/doc/sdk_cocoapods.md)
@@ -9,7 +9,7 @@
 * [Connection and Messaging Reliability](https://github.com/Azure/azure-iot-sdk-c/blob/master/doc/connection_and_messaging_reliability.md)
 * [Devbox Setup](https://github.com/Azure/azure-iot-sdk-c/blob/master/doc/devbox_setup.md)
 
-### IotHub Client
+## IotHub Client
 * [README](https://github.com/Azure/azure-iot-sdk-c/wiki/IoTHub-Client)
 
 **Walkthroughs**
