@@ -1,7 +1,2 @@
-Test
-# Test
-## Test
-### Test
-* Test
-* Test
-Test
+## [IotHub Client](https://github.com/Azure/azure-iot-sdk-c/wiki/IoTHub-Client)
+* [Walkthrough: Ubuntu Telemetry](https://github.com/Azure/azure-iot-sdk-c/wiki/Ubuntu-Telemetry-Walkthrough)
