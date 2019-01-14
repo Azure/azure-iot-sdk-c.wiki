@@ -12,7 +12,7 @@ The Azure IoT C SDK and accompanying libraries enable developers to more easily 
 
 ### New to the Azure IoT C SDK?
 
-* **[Ubuntu Telemetry Walkthrough](./doc/ubuntu_telemetry_walkthrough.md):** On Ubuntu, compile a basic  application that sends telemetry to your IoT Hub device.
+* **[Ubuntu Telemetry Walkthrough](https://github.com/Azure/azure-iot-sdk-c/wiki/Ubuntu-Telemetry-Walkthrough):** On Ubuntu, compile a basic  application that sends telemetry to your IoT Hub device.
 
 # C SDK Wiki
 
