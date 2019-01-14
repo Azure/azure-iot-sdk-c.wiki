@@ -9,7 +9,8 @@
 * [Connection and Messaging Reliability](https://github.com/Azure/azure-iot-sdk-c/blob/master/doc/connection_and_messaging_reliability.md)
 * [Devbox Setup](https://github.com/Azure/azure-iot-sdk-c/blob/master/doc/devbox_setup.md)
 
-### [IotHub Client](https://github.com/Azure/azure-iot-sdk-c/wiki/IoTHub-Client)
+### IotHub Client
+* [README](https://github.com/Azure/azure-iot-sdk-c/wiki/IoTHub-Client)
 
 **Walkthroughs**
 * [Telemetry on Ubuntu](https://github.com/Azure/azure-iot-sdk-c/wiki/Ubuntu-Telemetry-Walkthrough)
