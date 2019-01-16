@@ -56,7 +56,6 @@ To find Azure IoT SDKs in other languages, please refer to the [azure-iot-sdks](
 
 To learn more about building Azure IoT Applications, you can visit the [Azure IoT Dev Center](https://azure.microsoft.com/en-us/develop/iot/).
 
----
 
 [iot-dev-center]: http://azure.com/iotdev
 [iot-hub-documentation]: https://docs.microsoft.com/azure/iot-hub/
