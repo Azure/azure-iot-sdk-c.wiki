@@ -57,7 +57,6 @@ To find Azure IoT SDKs in other languages, please refer to the [azure-iot-sdks](
 To learn more about building Azure IoT Applications, you can visit the [Azure IoT Dev Center](https://azure.microsoft.com/en-us/develop/iot/).
 
 ---
-This project has adopted the [Microsoft Open Source Code of Conduct](https://opensource.microsoft.com/codeofconduct/). For more information see the [Code of Conduct FAQ](https://opensource.microsoft.com/codeofconduct/faq/) or contact [opencode@microsoft.com](mailto:opencode@microsoft.com) with any additional questions or comments.
 
 [iot-dev-center]: http://azure.com/iotdev
 [iot-hub-documentation]: https://docs.microsoft.com/azure/iot-hub/
