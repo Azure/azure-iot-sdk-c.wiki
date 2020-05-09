@@ -277,7 +277,6 @@ IoTHubDeviceClient_LL_SetOption(device_ll_handle, OPTION_SAS_TOKEN_LIFETIME, &sa
 
 10. Summary
 
-In summary, the default data usage of the IoT Hub client for SAS token refreshes and keep-alives is of about 4602.3 bytes/hour. 
+The default data usage of the IoT Hub client over MQTT protocol for SAS token refreshes and keep-alives is of about 4602.3 bytes/hour. 
 
-If optimizations are applied to reduce the keep-alives to once every 1760 seconds and SAS token refreshes to once every 12 hours, 
-the data traffic is decreases to 617.3 bytes/hour (a reduction of 86.6%).
+If optimizations are applied to reduce the keep-alives to once every 1760 seconds and SAS token refreshes to once every 12 hours, the data traffic is decreases to 617.3 bytes/hour (a reduction of 86.6%).
